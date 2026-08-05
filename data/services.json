@@ -1,0 +1,68 @@
+[
+  {
+    "id": "resume-building",
+    "name": "Resume Building",
+    "keywords": ["resume", "cv", "cover letter", "job search"],
+    "departmentIds": ["job-business-academy"]
+  },
+  {
+    "id": "job-assistance",
+    "name": "Job Assistance",
+    "keywords": ["job", "employment", "career coaching", "placement", "interview prep"],
+    "departmentIds": ["job-business-academy"]
+  },
+  {
+    "id": "hha-training",
+    "name": "HHA Training",
+    "keywords": ["home health aide", "hha", "caregiver", "certification"],
+    "departmentIds": ["job-business-academy"]
+  },
+  {
+    "id": "security-guard-training",
+    "name": "Security Guard Training",
+    "keywords": ["security guard", "8 hour course", "16 hour course", "guard card"],
+    "departmentIds": ["job-business-academy"]
+  },
+  {
+    "id": "osha-training",
+    "name": "OSHA Training",
+    "keywords": ["osha", "safety training", "construction safety", "osha 10", "osha 30"],
+    "departmentIds": ["job-business-academy"]
+  },
+  {
+    "id": "esol",
+    "name": "ESOL / English Classes",
+    "keywords": ["esol", "esl", "english", "language classes", "conversation practice"],
+    "departmentIds": ["adult-learning-center", "new-americans-program"]
+  },
+  {
+    "id": "ged-prep",
+    "name": "GED Preparation",
+    "keywords": ["ged", "high school equivalency", "test prep"],
+    "departmentIds": ["adult-learning-center"]
+  },
+  {
+    "id": "digital-literacy",
+    "name": "Digital Literacy / Computer Skills",
+    "keywords": ["computer class", "digital literacy", "basic computer skills", "internet basics"],
+    "departmentIds": ["adult-learning-center"]
+  },
+  {
+    "id": "immigration-assistance",
+    "name": "Immigration Assistance",
+    "keywords": ["immigration", "visa", "citizenship", "green card", "legal aid", "daca"],
+    "departmentIds": ["new-americans-program"]
+  },
+  {
+    "id": "citizenship-classes",
+    "name": "Citizenship Classes",
+    "keywords": ["citizenship", "naturalization", "civics test"],
+    "departmentIds": ["new-americans-program"]
+  },
+  {
+    "id": "translation-services",
+    "name": "Translation & Interpretation",
+    "keywords": ["translation", "interpreter", "language access"],
+    "departmentIds": ["new-americans-program"]
+  }
+]

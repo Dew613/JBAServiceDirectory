@@ -1,0 +1,23 @@
+[
+  {
+    "id": "job-business-academy",
+    "name": "Job & Business Academy",
+    "shortName": "Job & Business",
+    "color": "#2F6FED",
+    "description": "Career training, certifications, and employment placement support."
+  },
+  {
+    "id": "adult-learning-center",
+    "name": "Adult Learning Center",
+    "shortName": "Adult Learning",
+    "color": "#8B5CF6",
+    "description": "Adult education, literacy, and English language classes."
+  },
+  {
+    "id": "new-americans-program",
+    "name": "New Americans Program",
+    "shortName": "New Americans",
+    "color": "#1F9E7A",
+    "description": "Immigration legal support and resettlement services."
+  }
+]

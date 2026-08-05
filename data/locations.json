@@ -1,0 +1,137 @@
+[
+  {
+    "id": "downtown-community-center",
+    "name": "Downtown Community Center",
+    "departmentIds": ["job-business-academy", "adult-learning-center"],
+    "serviceIds": ["resume-building", "job-assistance", "esol", "ged-prep", "digital-literacy"],
+    "address": {
+      "line1": "123 Main Street",
+      "line2": "Suite 200",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10007"
+    },
+    "coordinates": { "lat": 40.7128, "lng": -74.0060 },
+    "phone": "(212) 555-0148",
+    "email": "downtown@example.org",
+    "website": "https://example.org/downtown",
+    "hours": {
+      "monday": { "open": "09:00", "close": "17:00" },
+      "tuesday": { "open": "09:00", "close": "17:00" },
+      "wednesday": { "open": "09:00", "close": "17:00" },
+      "thursday": { "open": "09:00", "close": "20:00" },
+      "friday": { "open": "09:00", "close": "16:00" },
+      "saturday": { "open": "10:00", "close": "14:00" },
+      "sunday": null
+    },
+    "notes": "Walk-ins welcome Tuesday and Thursday mornings. Evening ESOL classes Thursdays."
+  },
+  {
+    "id": "brooklyn-workforce-hub",
+    "name": "Brooklyn Workforce Hub",
+    "departmentIds": ["job-business-academy"],
+    "serviceIds": ["resume-building", "job-assistance", "hha-training", "security-guard-training", "osha-training"],
+    "address": {
+      "line1": "487 Flatbush Avenue",
+      "line2": "",
+      "city": "Brooklyn",
+      "state": "NY",
+      "zip": "11225"
+    },
+    "coordinates": { "lat": 40.6620, "lng": -73.9605 },
+    "phone": "(718) 555-0177",
+    "email": "brooklyn@example.org",
+    "website": "https://example.org/brooklyn",
+    "hours": {
+      "monday": { "open": "08:30", "close": "17:00" },
+      "tuesday": { "open": "08:30", "close": "17:00" },
+      "wednesday": { "open": "08:30", "close": "17:00" },
+      "thursday": { "open": "08:30", "close": "17:00" },
+      "friday": { "open": "08:30", "close": "15:00" },
+      "saturday": null,
+      "sunday": null
+    },
+    "notes": "HHA certification cohorts start monthly — call ahead to register."
+  },
+  {
+    "id": "queens-new-americans-center",
+    "name": "Queens New Americans Center",
+    "departmentIds": ["new-americans-program", "adult-learning-center"],
+    "serviceIds": ["immigration-assistance", "citizenship-classes", "translation-services", "esol"],
+    "address": {
+      "line1": "82-14 Roosevelt Avenue",
+      "line2": "2nd Floor",
+      "city": "Jackson Heights",
+      "state": "NY",
+      "zip": "11372"
+    },
+    "coordinates": { "lat": 40.7469, "lng": -73.8907 },
+    "phone": "(718) 555-0192",
+    "email": "queens@example.org",
+    "website": "https://example.org/queens",
+    "hours": {
+      "monday": { "open": "09:00", "close": "18:00" },
+      "tuesday": { "open": "09:00", "close": "18:00" },
+      "wednesday": { "open": "09:00", "close": "18:00" },
+      "thursday": { "open": "09:00", "close": "18:00" },
+      "friday": { "open": "09:00", "close": "17:00" },
+      "saturday": { "open": "09:00", "close": "13:00" },
+      "sunday": null
+    },
+    "notes": "Interpretation available in Spanish, Bengali, and Mandarin."
+  },
+  {
+    "id": "bronx-adult-learning-annex",
+    "name": "Bronx Adult Learning Annex",
+    "departmentIds": ["adult-learning-center"],
+    "serviceIds": ["esol", "ged-prep", "digital-literacy"],
+    "address": {
+      "line1": "1910 Grand Concourse",
+      "line2": "",
+      "city": "Bronx",
+      "state": "NY",
+      "zip": "10457"
+    },
+    "coordinates": { "lat": 40.8448, "lng": -73.9067 },
+    "phone": "(718) 555-0163",
+    "email": "bronx@example.org",
+    "website": "https://example.org/bronx",
+    "hours": {
+      "monday": { "open": "10:00", "close": "19:00" },
+      "tuesday": { "open": "10:00", "close": "19:00" },
+      "wednesday": null,
+      "thursday": { "open": "10:00", "close": "19:00" },
+      "friday": { "open": "10:00", "close": "16:00" },
+      "saturday": null,
+      "sunday": null
+    },
+    "notes": "Closed Wednesdays for staff training."
+  },
+  {
+    "id": "harlem-career-center",
+    "name": "Harlem Career Center",
+    "departmentIds": ["job-business-academy", "new-americans-program"],
+    "serviceIds": ["resume-building", "job-assistance", "osha-training", "immigration-assistance"],
+    "address": {
+      "line1": "215 West 125th Street",
+      "line2": "Suite 400",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10027"
+    },
+    "coordinates": { "lat": 40.8075, "lng": -73.9465 },
+    "phone": "(212) 555-0134",
+    "email": "harlem@example.org",
+    "website": "https://example.org/harlem",
+    "hours": {
+      "monday": { "open": "09:00", "close": "17:00" },
+      "tuesday": { "open": "09:00", "close": "17:00" },
+      "wednesday": { "open": "09:00", "close": "17:00" },
+      "thursday": { "open": "09:00", "close": "17:00" },
+      "friday": { "open": "09:00", "close": "17:00" },
+      "saturday": null,
+      "sunday": null
+    },
+    "notes": ""
+  }
+]
