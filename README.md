@@ -1,5 +1,7 @@
 # Service Directory
 
+https://dew613.github.io/JBAServiceDirectory/
+
 A searchable directory of services, departments, and locations. Intended for internal use. Staff can search or tap a quick filter to find a service, narrow by department, and see matching locations as a list and a map side by side.
 
 Live data lives in [`/data`](./data). If you're the one keeping that up to date, read [`STAFF-GUIDE.md`](./STAFF-GUIDE.md)
