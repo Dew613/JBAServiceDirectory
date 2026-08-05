@@ -1,6 +1,6 @@
 # Updating the directory data
 
-This is for whoever on our team is keeping the directory current — adding a new site, fixing hours, adding a service. You don't need to know how to code for any of this, just how to edit a text file carefully.
+This is for whoever on our team is keeping the directory current: adding a new site, fixing hours, adding a service. You don't need to know how to code for any of this, just how to edit a text file carefully.
 
 Everything lives in three files in the `data` folder:
 
@@ -86,21 +86,9 @@ Open `data/departments.json`:
 }
 ```
 
-Pick a `color` that's clearly different from our existing department colors — it's used as a visual tag across the site (map pins, filter buttons, cards), so people learn to recognize it. Any hex color works; if you want to double check two colors are distinguishable, a quick search for "hex color picker" will get you a tool that shows a preview.
-
-## Before you save
-
-Run this from a terminal in the project folder:
-
-```bash
-npm run validate-data
-```
-
-It reads through all three files and tells you exactly what's wrong — a location pointing at a department that doesn't exist, a missing hours entry, coordinates that are clearly off. Fix everything it flags before pushing.
 
 ## Publishing the change
 
-Once `validate-data` comes back clean:
 
 ```bash
 git add data
@@ -108,4 +96,4 @@ git commit -m "Update locations"
 git push
 ```
 
-That's it — the site rebuilds and redeploys on its own within a couple of minutes.
+The site shold rebuild and redeploy on its own within a couple of minutes.
